@@ -12,10 +12,10 @@ Download these free samples — 5 rules per stack:
 
 | Stack | Free Rules | Full Version |
 |-------|-----------|--------------|
-| React 19 | [react19-lite.cursorrules](free/react19-lite.cursorrules) | [Frontend Collection →](https://ruleforge.lemonsqueezy.com) |
-| Next.js 15 | [nextjs15-lite.cursorrules](free/nextjs15-lite.cursorrules) | [Frontend Collection →](https://ruleforge.lemonsqueezy.com) |
-| Go 1.22+ | [go-lite.cursorrules](free/go-lite.cursorrules) | [Backend Collection →](https://ruleforge.lemonsqueezy.com) |
-| Python/FastAPI | [python-fastapi-lite.cursorrules](free/python-fastapi-lite.cursorrules) | [Backend Collection →](https://ruleforge.lemonsqueezy.com) |
+| React 19 | [react19-lite.cursorrules](free/react19-lite.cursorrules) | [Frontend Collection →](https://app.lemonsqueezy.com/share/954886) |
+| Next.js 15 | [nextjs15-lite.cursorrules](free/nextjs15-lite.cursorrules) | [Frontend Collection →](https://app.lemonsqueezy.com/share/954886) |
+| Go 1.22+ | [go-lite.cursorrules](free/go-lite.cursorrules) | [Backend Collection →](https://app.lemonsqueezy.com/share/954886) |
+| Python/FastAPI | [python-fastapi-lite.cursorrules](free/python-fastapi-lite.cursorrules) | [Backend Collection →](https://app.lemonsqueezy.com/share/954886) |
 
 ## Pro Collections
 
@@ -32,7 +32,7 @@ Download these free samples — 5 rules per stack:
 - **Tailwind CSS v4** — CSS-first config, `@utility`, container queries
 - **TypeScript 5.x** — `satisfies`, branded types, `using`, no `any`
 
-[**Get Frontend Collection →**](https://ruleforge.lemonsqueezy.com)
+[**Get Frontend Collection →**](https://app.lemonsqueezy.com/share/954886)
 
 ### Backend Engineer Collection — $49
 
@@ -47,13 +47,13 @@ Download these free samples — 5 rules per stack:
 - **Docker** — Multi-stage builds, non-root, layer caching, Compose v2
 - **PostgreSQL** — Parameterized queries, `jsonb`, partial indexes, RLS
 
-[**Get Backend Collection →**](https://ruleforge.lemonsqueezy.com)
+[**Get Backend Collection →**](https://app.lemonsqueezy.com/share/954886)
 
 ### Full Bundle — $69
 
 Both collections + lifetime updates.
 
-[**Get Full Bundle →**](https://ruleforge.lemonsqueezy.com)
+[**Get Full Bundle →**](https://app.lemonsqueezy.com/share/954840)
 
 ## How It Works
 

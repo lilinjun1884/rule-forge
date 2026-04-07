@@ -1,5 +1,5 @@
 # RuleForge Lite | Python FastAPI — Free Edition (5 of 18 rules)
-# Full version: https://ruleforge.lemonsqueezy.com
+# Full version: https://app.lemonsqueezy.com/share/954886
 
 ## Project Context
 Python 3.12+, FastAPI, Pydantic v2, SQLAlchemy 2.0 async, TypeScript-level type safety.
@@ -40,4 +40,4 @@ Python 3.12+, FastAPI, Pydantic v2, SQLAlchemy 2.0 async, TypeScript-level type 
 
 ## Want 13 more rules?
 Get the full Python/FastAPI pack (18 rules × 4 IDE formats) in the **Backend Engineer Collection**:
-👉 https://ruleforge.lemonsqueezy.com
+👉 https://app.lemonsqueezy.com/share/954886
