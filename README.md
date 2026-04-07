@@ -19,7 +19,7 @@ Download these free samples — 5 rules per stack:
 
 ## Pro Collections
 
-### Frontend Engineer Collection — $29
+### Frontend Engineer Collection
 
 8 stacks × 15-20 rules × 4 IDE formats:
 
@@ -34,7 +34,7 @@ Download these free samples — 5 rules per stack:
 
 [**Get Frontend Collection →**](https://app.lemonsqueezy.com/share/954888)
 
-### Backend Engineer Collection — $49
+### Backend Engineer Collection
 
 8 stacks × 15-18 rules × 4 IDE formats:
 
@@ -49,7 +49,7 @@ Download these free samples — 5 rules per stack:
 
 [**Get Backend Collection →**](https://app.lemonsqueezy.com/share/954886)
 
-### Full Bundle — $69
+### Full Bundle
 
 Both collections + lifetime updates.
 
