@@ -1,0 +1,43 @@
+# RuleForge Lite | Python FastAPI — Free Edition (5 of 18 rules)
+# Full version: https://ruleforge.lemonsqueezy.com
+
+## Project Context
+Python 3.12+, FastAPI, Pydantic v2, SQLAlchemy 2.0 async, TypeScript-level type safety.
+
+---
+
+## Rule 1: Pydantic v2 for Validation
+**CONTEXT**: When validating request/response data.
+**DO**: Use `BaseModel` with `Field()` constraints and validators.
+**DON'T**: Never manually parse dicts or use `try/except` for validation.
+**WHY**: Pydantic v2 is 5-50x faster than v1 and provides type-safe validation with automatic OpenAPI docs.
+
+## Rule 2: Async Handlers
+**CONTEXT**: When writing route handlers.
+**DO**: Always `async def` for handlers with I/O. Use `AsyncSession` for database.
+**DON'T**: Never use sync `def` for database or HTTP operations.
+**WHY**: Async handlers don't block the event loop, enabling concurrent request handling.
+
+## Rule 3: Dependency Injection with `Depends()`
+**CONTEXT**: When handlers need services, DB sessions, or auth.
+**DO**: Use `Annotated[T, Depends(get_db)]` pattern for DI.
+**DON'T**: Never use global state or import services directly.
+**WHY**: DI is testable (swap deps in tests), composable, and explicit about requirements.
+
+## Rule 4: SQLAlchemy 2.0 Style
+**CONTEXT**: When querying the database.
+**DO**: Use `select(User).where(User.id == id)` with `AsyncSession`.
+**DON'T**: Never use `session.query(User)` — that's SQLAlchemy 1.x legacy.
+**WHY**: 2.0 style is async-compatible, more explicit, and future-proof.
+
+## Rule 5: Lifespan Context Manager
+**CONTEXT**: When running startup/shutdown code.
+**DO**: Use `@asynccontextmanager` lifespan in `app = FastAPI(lifespan=lifespan)`.
+**DON'T**: Never use `@app.on_event("startup")` — it's deprecated.
+**WHY**: Lifespan is the modern pattern, supports dependency injection, and handles cleanup properly.
+
+---
+
+## Want 13 more rules?
+Get the full Python/FastAPI pack (18 rules × 4 IDE formats) in the **Backend Engineer Collection**:
+👉 https://ruleforge.lemonsqueezy.com

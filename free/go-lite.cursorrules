@@ -1,0 +1,43 @@
+# RuleForge Lite | Go 1.22+ — Free Edition (5 of 18 rules)
+# Full version: https://ruleforge.lemonsqueezy.com
+
+## Project Context
+Go 1.22+, standard library preferred, structured logging, context-first.
+
+---
+
+## Rule 1: Structured Logging with `log/slog`
+**CONTEXT**: When logging anything.
+**DO**: Use `slog.Info("message", slog.String("key", value))` with JSON handler.
+**DON'T**: Never use `log.Println` or `fmt.Println` for logging.
+**WHY**: `slog` produces structured JSON logs queryable in log aggregation systems.
+
+## Rule 2: Error Wrapping with `%w`
+**CONTEXT**: When returning errors.
+**DO**: Use `fmt.Errorf("operation failed: %w", err)` to preserve error chains.
+**DON'T**: Never discard errors with `_` or use `log.Fatal` in library code.
+**WHY**: `%w` enables `errors.Is`/`errors.As` for proper error handling upstream.
+
+## Rule 3: Context as First Parameter
+**CONTEXT**: When writing functions that do I/O.
+**DO**: `func DoWork(ctx context.Context, ...) error` — always first param, named `ctx`.
+**DON'T**: Never store contexts in structs or omit them from I/O functions.
+**WHY**: Context enables cancellation, timeouts, and request-scoped values.
+
+## Rule 4: Go 1.22+ HTTP Routing
+**CONTEXT**: When creating HTTP handlers.
+**DO**: Use `mux.HandleFunc("GET /api/users/{id}", handler)` with method patterns.
+**DON'T**: Never use third-party routers unless you need regex routes or middleware chaining.
+**WHY**: Go 1.22 ServeMux supports methods and path params natively.
+
+## Rule 5: Table-Driven Tests
+**CONTEXT**: When writing tests.
+**DO**: Use `[]struct{ name string; ... }` with `t.Run(tt.name, ...)` subtests.
+**DON'T**: Never write separate test functions for each case.
+**WHY**: Table-driven tests are idiomatic Go, easy to extend, and produce clear output.
+
+---
+
+## Want 13 more rules?
+Get the full Go pack (18 rules × 4 IDE formats) in the **Backend Engineer Collection**:
+👉 https://ruleforge.lemonsqueezy.com

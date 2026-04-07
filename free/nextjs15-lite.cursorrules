@@ -1,0 +1,43 @@
+# RuleForge Lite | Next.js 15 — Free Edition (5 of 20 rules)
+# Full version: https://ruleforge.lemonsqueezy.com
+
+## Project Context
+Next.js 15, App Router, TypeScript strict, Tailwind CSS, Prisma.
+
+---
+
+## Rule 1: App Router Only
+**CONTEXT**: When generating pages or routing code.
+**DO**: Use `app/` directory with `page.tsx`, `layout.tsx`, `loading.tsx`, `error.tsx`.
+**DON'T**: Never use `getServerSideProps`, `getStaticProps`, or `pages/` directory.
+**WHY**: App Router is the default in Next.js 15. Pages Router is legacy.
+
+## Rule 2: Server Components by Default
+**CONTEXT**: When creating any component.
+**DO**: Default to Server Component. Only add `'use client'` when component uses hooks or browser APIs.
+**DON'T**: Never add `'use client'` to pages or layouts unless required.
+**WHY**: Server Components enable direct data fetching and reduce client bundle.
+
+## Rule 3: Server Actions for Mutations
+**CONTEXT**: When handling form submissions or data mutations.
+**DO**: Use `<form action={serverAction}>` with `revalidatePath`/`revalidateTag`.
+**DON'T**: Never create API routes for internal mutations.
+**WHY**: Server Actions are type-safe, handle revalidation, and work with progressive enhancement.
+
+## Rule 4: `generateMetadata` for SEO
+**CONTEXT**: When setting page titles, descriptions, OG tags.
+**DO**: Export `async function generateMetadata()` from page files.
+**DON'T**: Never use `Head` component or `react-helmet`.
+**WHY**: `generateMetadata` is async, supports dynamic data, and renders in SSR.
+
+## Rule 5: Use `next/navigation`
+**CONTEXT**: When using router or navigation.
+**DO**: Import from `next/navigation`: `useRouter`, `usePathname`, `useSearchParams`.
+**DON'T**: Never import from `next/router` (Pages Router).
+**WHY**: `next/navigation` is the App Router API. `next/router` only works with Pages Router.
+
+---
+
+## Want 15 more rules?
+Get the full Next.js 15 pack (20 rules × 4 IDE formats) in the **Frontend Engineer Collection**:
+👉 https://ruleforge.lemonsqueezy.com

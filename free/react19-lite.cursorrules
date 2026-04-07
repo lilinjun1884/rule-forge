@@ -1,0 +1,43 @@
+# RuleForge Lite | React 19 — Free Edition (5 of 18 rules)
+# Full version: https://ruleforge.lemonsqueezy.com
+
+## Project Context
+React 19, TypeScript strict mode, Server Components default.
+
+---
+
+## Rule 1: Use `use()` for Data Fetching
+**CONTEXT**: When fetching data in a Client Component.
+**DO**: Use `use(promise)` with `<Suspense>`. Pass unresolved promises from Server Components.
+**DON'T**: Never use `useEffect` + `useState` for data fetching.
+**WHY**: `use()` integrates with Suspense, eliminates loading state boilerplate, and enables streaming.
+
+## Rule 2: Server Components by Default
+**CONTEXT**: When creating any component.
+**DO**: Default to Server Components. Only add `'use client'` for hooks or browser APIs.
+**DON'T**: Never add `'use client'` to components without interactivity.
+**WHY**: Server Components reduce client JS bundle size and enable direct data access.
+
+## Rule 3: `useActionState` for Forms
+**CONTEXT**: When handling form submissions.
+**DO**: Use `useActionState(action, initialState)` → `[state, formAction, isPending]`.
+**DON'T**: Never use `onSubmit` + `fetch` for form handling.
+**WHY**: Server Actions handle validation, revalidation, and error states in one pattern.
+
+## Rule 4: No Manual Memoization
+**CONTEXT**: When writing components.
+**DO**: Write plain code — React Compiler handles memoization automatically.
+**DON'T**: Never use `useMemo`, `useCallback`, or `React.memo` in React 19+ projects.
+**WHY**: React Compiler does this better than manual memoization.
+
+## Rule 5: `ref` as a Regular Prop
+**CONTEXT**: When passing refs to components.
+**DO**: Accept `ref` directly in props: `ref?: React.Ref<HTMLElement>`.
+**DON'T**: Never use `forwardRef` — it's deprecated in React 19.
+**WHY**: React 19 passes refs as regular props, eliminating the `forwardRef` wrapper.
+
+---
+
+## Want 13 more rules?
+Get the full React 19 pack (18 rules × 4 IDE formats) in the **Frontend Engineer Collection**:
+👉 https://ruleforge.lemonsqueezy.com

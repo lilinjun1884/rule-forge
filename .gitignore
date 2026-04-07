@@ -1,0 +1,5 @@
+dist/
+products/
+.claude/
+需求描述和方案草稿.md
+*.zip
